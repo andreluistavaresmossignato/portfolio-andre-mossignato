@@ -1,0 +1,39 @@
+# Dependências
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js e arquivos gerados
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Variáveis de ambiente e segredos
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Hospedagem
+.vercel/
+.netlify/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
